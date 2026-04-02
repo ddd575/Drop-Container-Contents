@@ -1,0 +1,12 @@
+{
+  "key.dropper.drop_container": "Drop Container Contents",
+  "key.dropper.toggle_whitelist": "Toggle Container Whitelist",
+  "key.categories.dropper": "Container Dropper",
+  "config.dropper.whitelist": "Container Whitelist",
+  "config.dropper.enable_debug_logging": "Enable Debug Logging",
+  "config.dropper.enable_info_logging": "Enable Info Logging",
+
+  "message.dropper.added_to_whitelist": "§aAdded §e%s §ato whitelist.",
+  "message.dropper.removed_from_whitelist": "§cRemoved §e%s §cfrom whitelist.",
+  "message.dropper.not_a_container": "§cThis block is not a container!"
+}
