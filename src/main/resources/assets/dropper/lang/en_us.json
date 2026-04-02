@@ -1,0 +1,8 @@
+{
+  "key.dropper.drop_container": "Drop Container Items",
+  "key.dropper.toggle_whitelist": "Toggle Block Whitelist",
+  "key.categories.dropper": "Drop Container Contents",
+  "message.dropper.added_to_whitelist": "Added %s to block whitelist",
+  "message.dropper.removed_from_whitelist": "Removed %s from block whitelist",
+  "message.dropper.not_a_container": "Target block is not a container"
+}

@@ -1,0 +1,8 @@
+{
+  "key.dropper.drop_container": "取出容器物品",
+  "key.dropper.toggle_whitelist": "切换方块白名单",
+  "key.categories.dropper": "一键取出容器",
+  "message.dropper.added_to_whitelist": "已将 %s 添加到方块白名单",
+  "message.dropper.removed_from_whitelist": "已将 %s 从方块白名单移除",
+  "message.dropper.not_a_container": "目标方块不是容器"
+}
